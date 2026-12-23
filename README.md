@@ -62,3 +62,15 @@ Practice project from the Reproducible and Open Science lessons.
 ## Get the data
 
     pixi exec python scripts/download_data.py
+
+## Container Provenance
+
+The analysis was executed using the following Docker image:
+
+- Image: `ghcr.io/hafishendriansyah/ltee-project:0.1.0`
+- Image ID: `sha256:c982f8207ffeab5e983ba0629b7ba5c1a98fbd6851b5c65e40409ffdd9656b1f`
+- Registry digest: `ltee-project@sha256:c982f8207ffeab5e983ba0629b7ba5c1a98fbd6851b5c65e40409ffdd9656b1f`
+
+## Container
+
+Docker image built from pixi.lock: `docker build --platform linux/amd64 -f containers/Dockerfile --build-arg ENV_NAME=pipeline -t ltee-project:0.1.0 .`
